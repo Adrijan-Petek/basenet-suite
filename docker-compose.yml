@@ -1,0 +1,4 @@
+services:
+  basenet:
+    build: .
+    command: ["basenet", "--nodes", "40", "--p", "0.10", "--seed", "1"]

@@ -1,0 +1,33 @@
+[project]
+name = "basenet-suite"
+version = "0.2.0"
+description = "BaseNet Suite: random network generator with CLI + GUI + exports + CI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name="BaseNet Suite Maintainers"}]
+keywords = ["graph", "network", "random", "erdos-renyi", "barabasi-albert", "watts-strogatz", "tkinter"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.4.0"]
+
+[project.scripts]
+basenet = "basenet.cli.main:main"
+basenet-gui = "basenet.gui.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

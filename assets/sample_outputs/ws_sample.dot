@@ -1,0 +1,3 @@
+graph basenet {
+  0 -- 1;
+}

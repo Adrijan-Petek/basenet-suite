@@ -1,0 +1,17 @@
+{
+  "directed": false,
+  "nodes": [
+    {
+      "id": 0
+    },
+    {
+      "id": 1
+    }
+  ],
+  "edges": [
+    {
+      "src": 0,
+      "dst": 1
+    }
+  ]
+}
